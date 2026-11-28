@@ -1,0 +1,197 @@
+Vragenlijst ProjectReports – Gemeente Leusden
+
+Gemeente Leusden zoekt een systeem waarin alle gemeentelijke taken (projecten, wettelijke taken) geprioriteerd kunnen worden, en waarin inzichtelijk wordt welke middelen en capaciteit aan deze taken gekoppeld zijn.
+
+Onze aanpak in één zin: we beginnen met overzicht en een vaste, eenvoudige manier van rapporteren. Daarna groeit Leusden door naar prioriteren, capaciteit en sturen op doelen. Het einddoel is dat MT en college kunnen vertrouwen op de informatie, en alleen hoeven in te grijpen bij afwijkingen.
+
+ProjectReports kent drie abonnementen: Basic, Plus en Premium. Bij de antwoorden staat waar een functie onder valt.
+
+
+FUNCTIONALITEITEN
+
+1. Kan ProjectReports ingezet worden voor alle taken van de gemeentelijke organisatie of alleen voor bepaalde afdelingen of soorten werk?
+
+ProjectReports is er voor al het werk dat Leusden projectmatig aanpakt. Dat is werk met een plan, een budget, mensen, een begin en een eind. Denk aan woningbouwlocaties, omgevingsprogramma's en maatschappelijk vastgoed. Een wettelijke opgave hoort erbij als u die als project aanpakt, bijvoorbeeld de herijking van de woondeal.
+
+Doorlopend lijnwerk staat er niet als los item in. Het telt wel mee. In capaciteitsmanagement trekt u de tijd voor lijnwerk af van de beschikbare uren. Zo ziet u hoeveel ruimte er overblijft voor projecten en opgaven. Dat is precies waar prioriteren om draait.
+
+Het systeem is geschikt voor alle afdelingen.
+
+2. Hoe maakt het systeem de verschillende taken (projecten, reguliere werkzaamheden, wettelijke taken) inzichtelijk?
+
+Elk item krijgt kenmerken, zoals type (project, programma, wettelijke opgave), afdeling, opdrachtgever, omvang en het doel waaraan het bijdraagt. U filtert en groepeert daarop.
+
+Per item is er een korte voortgangsrapportage met stoplicht. Het systeem maakt daar automatisch één portfoliorapportage van.
+
+Regulier werk ziet u terug in de capaciteit: hoeveel tijd gaat naar de lijn, en hoeveel blijft over voor veranderwerk (zie vraag 1 en 5).
+
+We gebruiken uw eigen termen, bijvoorbeeld 'opgave' of 'projectleider'. Dan herkennen mensen het meteen.
+
+3. Hoe koppel je middelen en capaciteit aan de verschillende taken/projecten?
+
+Dat kan in stappen, passend bij waar Leusden nu staat.
+
+Stap 1, eenvoudig (Basic): we voegen aan het projectoverzicht twee velden toe. Omvang (S, M, L of XL) en kritieke resource, bijvoorbeeld Juridische Zaken of Communicatie. Dan ziet u direct waar JZ overvraagd wordt. Het jaarplan 2026 van team Ruimtelijke Ontwikkeling is een goed vertrekpunt.
+
+Expertise vroeg vastleggen: bij de start van een project legt u vast welke expertise nodig is. Denk aan JZ, privacy, communicatie en beheer na oplevering. Zo voorkomt u dat een project halverwege vastloopt omdat een toets ontbreekt of er geen beheercapaciteit is.
+
+Stap 2, uitgebreid (Premium): capaciteitsmanagement. Daarin zet u per expertise of rol de vraag uit projecten naast het aanbod. Dat vraagt wel dat leidinggevenden de bezetting actueel houden en aanvragen beoordelen. Begin hiermee als de basis staat.
+
+Middelen: per project legt u het budget vast. Met phase-gates (Plus) geeft u budget per fase vrij. Dat past bij de afspraak uit het coalitieakkoord om bij grote projecten vooraf te bepalen welke tijdelijke extra capaciteit nodig is.
+
+4. Kunnen werkzaamheden gekoppeld worden aan doelen, zodat inzicht gegeven kan worden aan welke (beleids-/college-) doelen de werkzaamheden bijdragen?
+
+Ja (Plus). U zet de doelen in een doelenboom: de prioriteiten uit het coalitieakkoord, de doelen uit de omgevingsvisie en doelen als de woningbouwopgave uit de woondeal. Projecten koppelt u aan die doelen.
+
+Per project legt u vast welk resultaat het oplevert en welk effect u verwacht. Het strategiedashboard laat zien welk werk aan welk doel bijdraagt.
+
+Wij zien een verwacht effect als een hypothese. U legt vast wat u verwacht, en volgt of het effect ook echt optreedt. Dit ondersteunt het collegeprogramma en de strategische meerjarenplanning die het coalitieakkoord vraagt.
+
+5. Kan ingezien worden welke personen aan dossiers gelinkt zijn, waar de knelpunten zitten in uren (van medewerker zelf) en planning (van het dossier/project)?
+
+Ja. Per project legt u de rollen vast: projectleider, opdrachtgever en betrokkenen. U ziet wie waar aan werkt.
+
+De planning en mijlpalen staan per project. Afwijkingen ziet u via het stoplicht.
+
+In capaciteitsmanagement (Premium) ziet u de beschikbare uren: contracturen maal het deel dat beschikbaar is voor projecten, min geplande afwezigheid. Daarnaast ziet u de geplande inzet op projecten per periode. Zo wordt zichtbaar wie of welk team overvraagd wordt.
+
+Gewerkte uren registreert u niet in ProjectReports. Die komen uit uw urenregistratie. De projectleider kan in de voortgangsrapportage wel aangeven of de inzet volgens plan loopt.
+
+Ons advies: begin bij de kritieke resources, zoals JZ, en niet bij elke medewerker.
+
+6. Kan het systeem ook voor terugkerende of cyclische werkzaamheden gebruikt worden, zoals P&C-processen, rapportages of wettelijke termijnen?
+
+Het P&C-proces zelf hoort niet in ProjectReports. Het systeem is voor werk met een begin en een eind.
+
+Wel sluit het aan op die cycli. U stemt het rapportageritme van de projecten af op de P&C-cyclus. Wettelijke termijnen binnen een project legt u vast als mijlpaal, met een datum, een status en een eigenaar. Mijlpalen die bijna verlopen of te laat zijn, worden zichtbaar in het overzicht en kunnen een melding geven. Welke signalen u wilt ontvangen, richten we samen in.
+
+7. Welke mate van detailniveau kun je gebruiken? En wat zou je voor Leusden aanraden?
+
+Het detailniveau is vrij te kiezen. Van één regel per item (status, omvang, eigenaar) tot een volledige planning met risico's, budget en capaciteit.
+
+Ons advies: begin klein, begin bij Ruimtelijke Ontwikkeling, en groei mee. Portfoliosturing mag geen extra project worden.
+
+Stap 1 (eerste 6 maanden, Basic): het jaarplan 2026 van Ruimtelijke Ontwikkeling in ProjectReports. Daarna een vaste, korte rapportage door projectleiders. MT en wethouder zien per kwartaal de status.
+
+Stap 2 (Plus): prioriteren en faseren, koppelen aan coalitieakkoord en omgevingsvisie, phase-gates en een eenvoudige vorm van capaciteit (omvang en kritieke resource). Uitbreiden naar andere teams.
+
+Stap 3 (Premium): volledig capaciteitsmanagement en een strategische meerjarenplanning voor de hele organisatie.
+
+U blijft in hetzelfde systeem. U zet alleen meer functionaliteit aan.
+
+8. Is het mogelijk om koppelingen te maken met een HR-systeem en een financieel systeem?
+
+Ons uitgangspunt is één bron. Gegevens worden afgeleid, niet gekopieerd. Financiële gegevens komen uit het financiële systeem en personeelsgegevens uit het HR-systeem. Projectinformatie leggen we in ProjectReports vast.
+
+ProjectReports heeft een API. Andere systemen kunnen daarmee gegevens ophalen en aanleveren. Elke koppeling krijgt een eigen, beveiligde sleutel met alleen de rechten die nodig zijn.
+
+Inloggen kan met single sign-on, zodat medewerkers hun gemeentelijke account gebruiken.
+
+Voor de start is er een Excel-import voor projecten, medewerkers en instellingen. Koppelingen met een specifiek HR- of financieel pakket bouwen we pas als de basis staat.
+
+Welke HR- en financiële systemen gebruikt Leusden?
+
+
+GEBRUIKERS
+
+9. Welke rollen maken gebruik van het pakket?
+
+Projectleiders, ook beleidsmedewerkers die die rol erbij doen: zij werken de voortgang bij.
+Opdrachtgevers en leidinggevenden: zij beoordelen, nemen besluiten en geven later capaciteit vrij.
+MT en college: zij krijgen het overzicht en de dashboards.
+Een portfoliorol: beheert het systeem en bewaakt de kwaliteit van de informatie.
+
+Per rol stelt u in wat iemand mag zien en doen.
+
+10. Hoe borgen jullie dat informatie in het systeem actueel blijft?
+
+Door het eenvoudig te houden. Een voortgangsrapportage kost een projectleider een paar minuten. Het systeem voegt alles automatisch samen, dus er is geen knip-en-plakwerk.
+
+Er is een vast rapportageritme. De rapportagedata staan per project vast, en projectleiders zien wat er openstaat.
+
+Het belangrijkste is dat MT en college de informatie echt gebruiken in hun overleg. Als er iets met de informatie gebeurt, blijven mensen haar bijwerken.
+
+Wij begeleiden de inrichting en de eerste rapportageronde. Wat daarbij hoort, spreken we vooraf af in een implementatievoorstel.
+
+
+RAPPORTAGES / STUURINFORMATIE
+
+11. Op welke manier kunnen rapportages gemaakt worden?
+
+De projectleider vult een korte voortgangsrapportage in: stoplicht, toelichting, risico's en benodigde besluiten.
+
+Het systeem maakt daar automatisch een portfoliorapportage van voor MT en college. Die is online te bekijken en te exporteren als PDF.
+
+U kunt filteren op afdeling, type werk, doel of status. De indeling en de termen sluiten aan op die van Leusden.
+
+12. Is er een overzicht, algemeen/per medewerker/per dossier of project, waar uren aan worden besteed? En of daar dan een tekort/overschot aan uren is?
+
+Ja, in capaciteitsmanagement (Premium). U ziet de geplande inzet naast de beschikbaarheid, per expertise, team en project. Tekorten en overschotten worden per periode zichtbaar.
+
+De gewerkte uren komen uit uw urenregistratie. Een koppeling kan via de API, maar voor de start raden we dat niet aan.
+
+Ons advies: breng eerst de kritieke resources, zoals JZ, per kwartaal in beeld. Probeer niet meteen alle uren te volgen.
+
+13. Op welke manier kun je de werkzaamheden in het systeem koppelen aan de P&C-cyclus?
+
+Stem het rapportageritme af op de P&C-cyclus (kadernota, begroting, voor- en najaarsnota). De portfoliorapportage wordt dan input voor die stukken.
+
+Per project legt u het budget en de dekking vast. Met phase-gates (Plus) geeft u budget per fase vrij. De startnotitie die het coalitieakkoord voor grote dossiers vraagt, kan de eerste gate zijn. Daarin staat ook welke expertise en capaciteit nodig zijn.
+
+Koppelt u projecten aan de doelen uit het coalitieakkoord, dan sluit dat aan op de programma's in de begroting 2027-2031.
+
+14. Is er inzicht wanneer welke dossiers/projecten worden gewerkt, bijvoorbeeld per kwartaal en meerjarig?
+
+Ja. Per project staan start, einde en mijlpalen. In de fasenplanning ziet u welk werk per kwartaal loopt, ook meerjarig.
+
+Ook ideeën en aanvragen kunnen erin, als initiatief met een eigen status, bijvoorbeeld Idee, Aanvraag, Besluit en Uitvoering. Die namen kiest u zelf. Zo ziet u welke opgaven er op u afkomen voordat iets start, en kunt u ze tegen elkaar afwegen.
+
+15. Werkt het systeem in jullie ervaring vooral goed voor managementinformatie, of ook echt in de dagelijkse sturing op de werkvloer?
+
+Het systeem is in de eerste plaats bedoeld voor management- en bestuursinformatie: overzicht, prioriteren en besluiten.
+
+Projectleiders gebruiken het voor hun eigen overzicht van voortgang, risico's en besluiten.
+
+Gedetailleerde dagplanning van teams is niet het doel. Hoeveel waarde het op de werkvloer heeft, hangt vooral af van de eenvoud en van of het MT er echt op stuurt.
+
+16. Geeft het systeem voldoende inzicht om meerjarig te kunnen sturen?
+
+Ja, als de basis op orde is. U krijgt een meerjarig overzicht van opgaven, doorlooptijden, budget en de inzet van kritieke resources.
+
+Hoe nauwkeurig dat is, groeit met de kwaliteit van de data. Een reëel beeld: jaar 1 overzicht, jaar 2 meerjarig sturen.
+
+17. Kun je de informatie uit het systeem voor bestuurlijke of managementbesluitvorming gebruiken?
+
+Ja. Daar is het voor. U gebruikt het bij keuzes als: wat krijgt voorrang, wat schuift op, wat stopt, en waar gaat capaciteit heen? Besluiten worden vastgelegd.
+
+Onze visie is 'van overzicht naar vertrouwen'. Spreek per project kaders en marges af, bijvoorbeeld voor tijd en budget. Wat binnen de marges blijft, hoeft niet langs het MT. Afwijkingen komen vanzelf op tafel.
+
+Dat scheelt ook tijd. Een plan hoeft niet langs veel lagen die hetzelfde beoordelen. De startnotitie wordt één keer goed beoordeeld, daarna stuurt u op afwijkingen. Zo kan het bestuur loslaten op basis van betrouwbare informatie, in plaats van alles te controleren.
+
+
+OVERIG
+
+18. Wat zijn de belangrijkste succesfactoren voor goed gebruik van het systeem?
+
+1. Bestuurlijk eigenaarschap. MT en college vragen om de informatie en gebruiken haar ook.
+2. Klein beginnen. Eerst overzicht en een vast rapportageritme, daarna uitbreiden.
+3. Eén duidelijke eigenaar van het portfolioproces.
+4. Projectleiders meenemen. Houd rekening met ongeveer een jaar voordat het gewoon is.
+5. Eigen taal en een eenvoudige indeling.
+6. Begeleiding bij de inrichting en bij elke volgende stap. Die stappen plannen we samen.
+
+19. Waarom is ProjectReports geschikt voor gemeente Leusden?
+
+Leusden wil projecten standaardiseren en professionaliseren. ProjectReports begint precies daar: één overzicht en één eenvoudige manier van rapporteren, te beginnen bij Ruimtelijke Ontwikkeling.
+
+Daarna groeit u door naar prioriteren, capaciteit en sturen op doelen, zonder van systeem te wisselen. Het einddoel is vertrouwen: MT en college sturen op kaders en afwijkingen, niet op elk detail.
+
+Het sluit aan op wat het coalitieakkoord vraagt: een gefaseerde planning omdat capaciteit en middelen beperkt zijn, vooraf bepalen welke capaciteit grote projecten nodig hebben, startnotities, en een strategische meerjarenplanning.
+
+De software is in één dagdeel ingericht en eenvoudig in gebruik. Een rapportage kost een projectleider een paar minuten. De verandering in werkwijze kost meer tijd. Daarom beginnen we klein en begeleiden we elke stap.
+
+Het systeem bevat bewezen modules voor capaciteit, risico's en doelen. Daarachter zit kennis van portfoliosturing. We werken in uw eigen termen.
+
+ProjectReports draait in een Europees datacenter. Alle gegevens blijven in de EU.
+
+Referenties bij vergelijkbare organisaties delen we graag op verzoek.

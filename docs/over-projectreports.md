@@ -1,0 +1,7 @@
+- Nederlands softwarebedrijf met een online tool voor project- en portfoliorapportage. De tool zet voortgangsrapportages van projectleiders automatisch om in portfoliorapportages, zodat directie en portfolioboards in één overzicht de status van alle projecten zien.
+- Functionaliteit loopt op van basis-voortgangsrapportage (Basic) via prioritering, koppeling aan strategische doelen, afhankelijkheden en phase-gate budgetvrijgave (Plus) tot capaciteits- en resourcemanagement en een strategiedashboard (Premium). Daarnaast is er een gratis OGSM-strategiedashboard.
+- Het probleem dat ze oplossen: rapporteren in Excel, PowerPoint en Word, met volle inboxen, handmatig controleren, knip-en-plakwerk en slecht zicht op besluiten.
+- Doelgroep: directies, portfolioboards en PMO's (vooral bij meer dan tien projecten), plus projectleiders, opdrachtgevers en stuurgroepleden als gebruikers.
+- Klanten zitten onder meer in de zorg, het onderwijs en de onderzoeksfinanciering (bijv. De Zorggroep, Hogeschool Leiden, ZonMw).
+- Kernbelofte: "overzicht en inzicht" en rust voor besluitvormers. Ze profileren zich met snelle implementatie (ongeveer een halve dag), gebruiksgemak en snel resultaat. De toon is praktisch en nuchter.
+- Een expliciete missie of expliciete kernwaarden zijn niet publiek bekend. [Vul aan wat je wel weet: huidige missie/visie, aantal medewerkers, oprichters, omzetfase, eigenaarschap.]
