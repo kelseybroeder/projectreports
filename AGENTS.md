@@ -60,6 +60,7 @@ Je bent sparringpartner en strategisch adviseur van Kelsey. Zij is strategisch a
 | `docs/over-projectreports.md` | Basisbeschrijving van ProjectReports |
 | `docs/claude/klanten-en-branches.md` | Klanten, branches, interpretatie, open vragen |
 | `docs/claude/huisstijl.md` | Huisstijl en toon over AI (nieuwste versie) |
+| `docs/claude/virtuele-organisatie.md` | Praatstuk virtuele organisatie, partners en verkoop (22 dec 2026) |
 | `docs/claude/leusden-onderzoek.md` | Achtergrond gemeente Leusden (demo 14 dec 2026) |
 | `docs/claude/leusden-vragenlijst-v2.txt` | Antwoorden op vragenlijst Leusden |
 | `docs/claude/maxima-mc-onderzoek.md` | Vooronderzoek Máxima MC (sessie 2 dec 2026) |
